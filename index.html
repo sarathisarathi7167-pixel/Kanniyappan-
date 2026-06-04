@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ta">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tamilan Kelvi Kural</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+    }
+
+    header {
+      background: #00695c;
+      color: white;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(to right, #00695c, #009688);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .search-box {
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .search-box input {
+      width: 75%;
+      padding: 15px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .search-box button {
+      padding: 15px 20px;
+      border: none;
+      background: #ff9800;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .section {
+      padding: 50px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00695c;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .questions {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .question-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn {
+      display: inline-block;
+      background: #009688;
+      color: white;
+      padding: 12px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #004d40;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">தமிழன் கேள்வி குரல்</div>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Ask Question</a>
+      <a href="#">Categories</a>
+      <a href="#">District Info</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>தமிழனின் கேள்வி - தமிழில் பதில்</h1>
+    <p>தமிழக மக்களின் கேள்விகளுக்கு எளிய பதில்கள்</p>
+
+    <div class="search-box">
+      <input type="text" placeholder="உங்கள் கேள்வியை எழுதுங்கள்...">
+      <button>தேடு</button>
+    </div>
+
+    <br>
+    <a href="#" class="btn">கேள்வி கேளுங்கள்</a>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">முக்கிய பிரிவுகள்</h2>
+
+    <div class="categories">
+      <div class="card">🌾 விவசாயம்</div>
+      <div class="card">🏛 அரசு திட்டங்கள்</div>
+      <div class="card">🎓 கல்வி</div>
+      <div class="card">💼 வேலைவாய்ப்பு</div>
+      <div class="card">🏥 சுகாதாரம்</div>
+      <div class="card">👩‍👩‍👧 மகளிர் குழுக்கள்</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">சமீபத்திய கேள்விகள்</h2>
+
+    <div class="questions">
+
+      <div class="question-card">
+        <h3>உஜ்வாலா திட்டத்தில் எப்படி விண்ணப்பிப்பது?</h3>
+        <p>அரசு திட்டங்கள்</p>
+      </div>
+
+      <div class="question-card">
+        <h3>நெல் பயிரில் பூச்சி தாக்குதலை எப்படி கட்டுப்படுத்துவது?</h3>
+        <p>விவசாயம்</p>
+      </div>
+
+      <div class="question-card">
+        <h3>12ஆம் வகுப்புக்குப் பிறகு என்ன படிக்கலாம்?</h3>
+        <p>கல்வி</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">AI உதவியாளர்</h2>
+
+    <div class="card">
+      <h3>🤖 தமிழ் AI Assistant</h3>
+      <p>
+        உங்கள் கேள்விகளை தமிழில் கேளுங்கள்.
+        உடனடி பதில்களைப் பெறுங்கள்.
+      </p>
+
+      <a href="#" class="btn">AI உடன் பேசுங்கள்</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Tamilan Kelvi Kural | அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை</p>
+  </footer>
+
+</body>
+
+</html>
